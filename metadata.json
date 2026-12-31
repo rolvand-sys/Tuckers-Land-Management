@@ -1,0 +1,10 @@
+{
+  "name": "Tucker's Land Management",
+  "description": "Tucker's Land Management, LLC | Land Clearing, Forestry Mulching, Grading, Excavation, Ponds, Culverts & Storm Clean-Up — Byhalia, MS\nServing Byhalia, North Mississippi, Memphis & West Tennessee · (662) 551-6418 · Owner-Operated by Bennett & Kristen Stone",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

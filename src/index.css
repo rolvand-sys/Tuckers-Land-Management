@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@source not "../docs";
+@source not "../dist";
+
+:root {
+  /* Primary: Tucker's Land Management Pine Green (#2E724C / #263F39) */
+  --cv-primary: #2E724C;
+  --cv-primary-dark: #24593B;
+  --cv-primary-ink: #263F39;
+
+  /* Secondary: Balanced Sage-Mint Highlights & Mid-Pine Accents */
+  --cv-accent: #A7D7BA;
+  --cv-accent-light: #D5EEDF;
+  --cv-gray: #4A5D57;
+  --cv-sage: #2E724C;
+  --cv-sage-soft: #EAF4EE;
+  --cv-light-green: #6BC28F;
+
+  /* Deep Pine Charcoal Surfaces matching #263F39 Logo Mark */
+  --cv-dark-surface: #192B27;
+  --cv-dark-card: #263F39;
+
+  /* Clean Light Neutral Canvas balancing White Logo Field */
+  --cv-canvas: #F5F7F5;
+  --cv-surface: #FFFFFF;
+  --cv-border: #D5DFD9;
+  --cv-ink: #152320;
+  --cv-muted: #4A5D57;
+}
+
+@theme {
+  --font-display: "Kanit", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Montserrat", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--cv-canvas);
+    color: var(--cv-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-weight: 700;
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.wood-grain-band {
+  background-color: var(--cv-dark-surface);
+  background-image:
+    radial-gradient(ellipse at 16% 18%, rgba(46, 114, 76, 0.28) 0%, transparent 56%),
+    radial-gradient(ellipse at 86% 80%, rgba(167, 215, 186, 0.12) 0%, transparent 54%);
+}
+
+@keyframes voiceBar {
+  0%, 100% {
+    transform: scaleY(0.32);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@media print {
+  @page {
+    size: letter;
+    margin: 0.45in;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #152320 !important;
+  }
+}
